@@ -1,0 +1,14 @@
+{
+  "appId": "com.cockroachlibrary.focus",
+  "appName": "Cockroach Library Focus",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0d1624"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#F5B963"
+    }
+  }
+}

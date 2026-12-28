@@ -1,0 +1,17 @@
+{
+  "name": "cockroach-library-focus",
+  "version": "1.0.0",
+  "description": "Cockroach Library Focus \u2014 Minimalist Pomodoro & Live-Synced 12-Hour Study Challenge Timer (3 PM \u2013 3 AM)",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/local-notifications": "^6.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
